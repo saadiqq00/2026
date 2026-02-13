@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to bottom, #ffb6c1, #ffc0cb);
+      text-align: center;
+      color: #fff;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 3em;
+    }
+
+    p {
+      font-size: 1.5em;
+      margin-bottom: 20px;
+    }
+
+    .kittens {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .kittens img {
+      width: 200px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 30px;
+      background-color: #ff69b4;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      background-color: #ff1493;
+    }
+
+    .heart {
+      font-size: 2em;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hey My Love 💕</h1>
+  <p>You make my heart melt like these kittens 🐱</p>
+
+  <div class="kittens">
+    <img src="https://placekitten.com/300/300" alt="Kitten">
+    <img src="https://placekitten.com/301/300" alt="Kitten">
+    <img src="https://placekitten.com/300/301" alt="Kitten">
+  </div>
+
+  <h1>Will you be my Valentine? 💖</h1>
+
+  <button onclick="sayYes()">Yes 💘</button>
+
+  <div class="heart" id="message"></div>
+
+  <script>
+    function sayYes() {
+      document.getElementById("message").innerHTML =
+        "Yayyy! 💞 I’m the luckiest person ever 😍🐱";
+    }
+  </script>
+
+</body>
+</html>
